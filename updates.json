@@ -1,7 +1,7 @@
 {
-  "weekId": "2026-12-01-mid",
-  "generated": "2026-12-01T06:43:51-06:00",
-  "summary": "Sophia Cyber Week: 20% off first month with code CYBER2026, ends Dec 4.",
+  "weekId": "2026-12-06",
+  "generated": "2026-12-06T07:49:22-06:00",
+  "summary": "All 52 lesson videos up, no plan changes. TryHackMe code DAY1: 30% off annual Premium.",
   "wguCatalog": "202610",
   "wguCourses": [
     {
@@ -194,9 +194,23 @@
     {
       "type": "info",
       "category": "deals",
-      "title": "Sophia: 20% off first month until Dec 4",
-      "detail": "Sophia's Cyber Week code CYBER2026 takes 20% off your first month (then $99/month). Works for returning subscribers and ends Dec 4, so use it when you reactivate today.",
-      "link": "https://www.sophia.org/lp/cyberweekpromo/"
+      "title": "TryHackMe: 30% off annual Premium (code DAY1)",
+      "detail": "TryHackMe's Advent of Cyber started Dec 1, and code DAY1 takes 30% off annual Premium (no end date posted). Only matters if you didn't buy Premium in the Black Friday sale; you need it for SOC Level 1 on Jan 16. The free daily rooms are optional, so skip them if your week is full.",
+      "link": "https://youtu.be/QabsECDD8ZM"
+    },
+    {
+      "type": "info",
+      "category": "videos",
+      "title": "NetworkChuck: Cisco ACL in 30 seconds",
+      "detail": "New short (Dec 1) blocking a host with a two-line Cisco access list. Save it for your ACL bundles later this month; it's a sponsored clip, not a full lesson.",
+      "link": "https://youtu.be/t_d8upMZmWE"
+    },
+    {
+      "type": "info",
+      "category": "certs",
+      "title": "Certs: nothing new this week",
+      "detail": "AZ-900 and SC-200 aren't on Microsoft's retirement list (updated Nov 30), and no free voucher event is open. A+ is still 220-1201/1202 with no new version.",
+      "link": "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams"
     }
   ]
 }
